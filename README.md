@@ -1,2 +1,7 @@
-# portfolio
-Hello, I'm Johannes tuhafeni , a student at the University of Namibia (UNAM) with a passion for technology, programming, and engineering. I enjoy solving real-world problems through software development and continuously expanding my technical skills.
+# Johanes Tuhafeni Portfolio
+
+Student Number: 222092203
+
+Email: johannestuhafeni001@gmail.com
+
+Open index.html in a browser to view the portfolio.
